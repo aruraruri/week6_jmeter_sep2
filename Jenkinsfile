@@ -8,7 +8,7 @@ pipeline {
     }
 
     tools {
-        maven 'Maven3'
+        maven 'MAVEN_HOME'
     }
 
     stages {
